@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wooden Dummy Berazategui | Artesanía Marcial</title>
+    <meta name="description"
+        content="Fabricación artesanal de Wooden Dummies (Muñecos de Madera) para Wing Chun y Artes Marciales en Berazategui. Calidad profesional.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-shapes"></i> WDB
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#products">Modelos</a></li>
+            <li><a href="#reviews">Reseñas</a></li>
+            <li><a href="#contact" class="btn-contact">Contacto</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-carousel">
+            <div class="hero-slide" style="background-image: url('images/hero/media__1772404663847.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/hero/media__1772404663988.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/hero/media__1772404664024.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/hero/media__1772404730227.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/hero/media__1772404730260.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Artesanía Marcial <br> <span class="highlight">Wooden Dummy Berazategui</span></h1>
+            <p>Entrena con la excelencia. Muñecos de madera fabricados con precisión y pasión por las artes marciales.
+            </p>
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary">Ver Catálogo</a>
+                <a href="#contact" class="btn btn-outline">Contáctanos</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container ">
+            <div class="section-title">
+                <h2>Sobre Nosotros</h2>
+                <p>Nuestra Pasión, Tu Entrenamiento</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Compromiso con la Calidad</h3>
+                    <p>En <strong>Wooden Dummy Berazategui</strong>, combinamos la carpintería tradicional con las
+                        especificaciones técnicas del Wing Chun para crear herramientas de entrenamiento duraderas y
+                        estéticamente impecables.</p>
+                    <p>Ubicados en Berazategui, Buenos Aires, nos dedicamos a proveer a escuelas y practicantes de todo
+                        el país con equipamiento de primera línea.</p>
+                    <ul class="features-list">
+                        <li><i class="fa-solid fa-check"></i> Maderas seleccionadas de alta resistencia.</li>
+                        <li><i class="fa-solid fa-check"></i> Medidas tradicionales y personalizadas.</li>
+                        <li><i class="fa-solid fa-check"></i> Acabados premium para interior y exterior.</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>+10</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Artesanal</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>ARG</h3>
+                        <p>Industria Nacional</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Gallery -->
+    <section id="products" class="section products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Modelos</h2>
+                <p>Diseñados para cada necesidad de entrenamiento</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img id="main-img-tradicional" src="images/tradicional/dummy_tradicional_1.jpg"
+                            alt="Wooden Dummy Tradicional" onclick="openLightbox(this)" style="cursor: pointer;"
+                            data-group="tradicional">
+                    </div>
+                    <div class="product-info">
+                        <h3>Modelo Clásico</h3>
+                        <p>El diseño original de Wing Chun. Fijado a la pared mediante soportes robustos, permite el
+                            balanceo natural del tronco, absorbiendo la energía de los golpes de forma tradicional.</p>
+                        <ul class="features-list"
+                            style="margin-bottom: 1.5rem; font-size: 0.95rem; color: var(--text-muted);">
+                            <li><i class="fa-solid fa-check"></i> Fijación mural firme</li>
+                            <li><i class="fa-solid fa-check"></i> Balanceo realista y fluido</li>
+                            <li><i class="fa-solid fa-check"></i> Ideal para interiores</li>
+                            <li><i class="fa-solid fa-check"></i> Incluye herrajes de montaje</li>
+                        </ul>
+
+                        <!-- Gallery Thumbnails -->
+                        <div class="product-thumbnails">
+                            <img src="images/tradicional/dummy_tradicional_1.jpg" alt="Vista 1" class="active-thumb"
+                                onclick="changeImage(this, 'main-img-tradicional')" data-group="tradicional">
+                            <img src="images/tradicional/dummy_tradicional_2.jpg" alt="Vista 2"
+                                onclick="changeImage(this, 'main-img-tradicional')" data-group="tradicional">
+                            <img src="images/tradicional/dummy_tradicional_3.jpg" alt="Vista 3"
+                                onclick="changeImage(this, 'main-img-tradicional')" data-group="tradicional">
+                            <img src="images/tradicional/dummy_tradicional_4.jpg" alt="Vista 4"
+                                onclick="changeImage(this, 'main-img-tradicional')" data-group="tradicional">
+                            <img src="images/tradicional/dummy_tradicional_5.jpg" alt="Vista 5"
+                                onclick="changeImage(this, 'main-img-tradicional')" data-group="tradicional">
+                        </div>
+
+                        <a href="#contact" class="product-btn" style="margin-top: 15px;">Consultar Precio <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img id="main-img-basetriangular" src="images/base_triangular/dummy_base_tri_1.jpg"
+                            alt="Wooden Dummy Base Triangular" onclick="openLightbox(this)" style="cursor: pointer;"
+                            data-group="basetriangular">
+                    </div>
+                    <div class="product-info">
+                        <h3>Modelo Base Triangular</h3>
+                        <p>Perfecto para espacios reducidos y gimnasios . Su estructura triangular ofrece estabilidad
+                            excepcional, soportando golpes de alta potencia sin moverse de su lugar.</p>
+                        <ul class="features-list"
+                            style="margin-bottom: 1.5rem; font-size: 0.95rem; color: var(--text-muted);">
+                            <li><i class="fa-solid fa-check"></i> No requiere instalación en pared</li>
+                            <li><i class="fa-solid fa-check"></i> Estructura de madera por encastre</li>
+                            <li><i class="fa-solid fa-check"></i> Máxima estabilidad</li>
+                            <li><i class="fa-solid fa-check"></i> Fácil de reubicar</li>
+                        </ul>
+
+                        <!-- Gallery Thumbnails -->
+                        <div class="product-thumbnails">
+                            <img src="images/base_triangular/dummy_base_tri_1.jpg" alt="Vista 1" class="active-thumb"
+                                onclick="changeImage(this, 'main-img-basetriangular')" data-group="basetriangular">
+                            <img src="images/base_triangular/dummy_base_tri_2.jpg" alt="Vista 2"
+                                onclick="changeImage(this, 'main-img-basetriangular')" data-group="basetriangular">
+                            <img src="images/base_triangular/dummy_base_tri_3.jpg" alt="Vista 3"
+                                onclick="changeImage(this, 'main-img-basetriangular')" data-group="basetriangular">
+                            <img src="images/base_triangular/dummy_base_tri_4.jpg" alt="Vista 4"
+                                onclick="changeImage(this, 'main-img-basetriangular')" data-group="basetriangular">
+                            <img src="images/base_triangular/dummy_base_tri_5.jpg" alt="Vista 5"
+                                onclick="changeImage(this, 'main-img-basetriangular')" data-group="basetriangular">
+                        </div>
+
+                        <a href="#contact" class="product-btn" style="margin-top: 15px;">Consultar Precio <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 3 Mockup (Reusing image contextually or distinct card) -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img id="main-img-compacto" src="images/compacto/dummy_compacto_1.jpg"
+                            alt="Wooden Dummy Compacto" onclick="openLightbox(this)" style="cursor: pointer;"
+                            data-group="compacto">
+                    </div>
+                    <div class="product-info">
+                        <h3>Modelo Compacto</h3>
+                        <p>Diseño compacto de 1/2 cuerpo. Ideal para apartamentos pequeños o espacios reducidos sin
+                            perder rebote.</p>
+                        <ul class="features-list"
+                            style="margin-bottom: 1.5rem; font-size: 0.95rem; color: var(--text-muted);">
+                            <li><i class="fa-solid fa-check"></i> Ahorra espacio significativo</li>
+                            <li><i class="fa-solid fa-check"></i> Rebote por sistema de resortes</li>
+                            <li><i class="fa-solid fa-check"></i> Fácil de montar y desmontar</li>
+                            <li><i class="fa-solid fa-check"></i> Peso reducido para transporte</li>
+                        </ul>
+
+                        <!-- Gallery Thumbnails -->
+                        <div class="product-thumbnails">
+                            <img src="images/compacto/dummy_compacto_1.jpg" alt="Vista 1" class="active-thumb"
+                                onclick="changeImage(this, 'main-img-compacto')" data-group="compacto">
+                            <img src="images/compacto/dummy_compacto_2.jpg" alt="Vista 2"
+                                onclick="changeImage(this, 'main-img-compacto')" data-group="compacto">
+                            <img src="images/compacto/dummy_compacto_3.jpg" alt="Vista 3"
+                                onclick="changeImage(this, 'main-img-compacto')" data-group="compacto">
+                            <img src="images/compacto/dummy_compacto_4.jpg" alt="Vista 4"
+                                onclick="changeImage(this, 'main-img-compacto')" data-group="compacto">
+                            <img src="images/compacto/dummy_compacto_5.jpg" alt="Vista 5"
+                                onclick="changeImage(this, 'main-img-compacto')" data-group="compacto">
+                        </div>
+
+                        <a href="#contact" class="product-btn" style="margin-top: 15px;">Consultar Precio <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img id="main-img-personalizado" src="images/personalizado/dummy_personalizado_1.jpg"
+                            alt="Wooden Dummy Personalizado" onclick="openLightbox(this)" style="cursor: pointer;"
+                            data-group="personalizado">
+                    </div>
+                    <div class="product-info">
+                        <h3>Modelo Personalizado</h3>
+                        <p>¿Necesitas medidas específicas o un diseño particular? Fabricamos tu dummy a medida,
+                            adaptándonos completamente a tu biotipo y requerimientos de entrenamiento.</p>
+
+                        <!-- Gallery Thumbnails -->
+                        <div class="product-thumbnails">
+                            <img src="images/personalizado/dummy_personalizado_1.jpg" alt="Vista 1" class="active-thumb"
+                                onclick="changeImage(this, 'main-img-personalizado')" data-group="personalizado">
+                            <img src="images/personalizado/dummy_personalizado_2.jpg" alt="Vista 2"
+                                onclick="changeImage(this, 'main-img-personalizado')" data-group="personalizado">
+                            <img src="images/personalizado/dummy_personalizado_3.jpg" alt="Vista 3"
+                                onclick="changeImage(this, 'main-img-personalizado')" data-group="personalizado">
+                            <img src="images/personalizado/dummy_personalizado_4.jpg" alt="Vista 4"
+                                onclick="changeImage(this, 'main-img-personalizado')" data-group="personalizado">
+                        </div>
+
+                        <a href="#contact" class="product-btn" style="margin-top: 15px;">Cotizar Ahora <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lo que dicen nuestros clientes</h2>
+            </div>
+            <div class="reviews-carousel">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Excelente calidad de terminación. El rebote de los brazos es perfecto para el entrenamiento de
+                        Chi Sao. Muy recomendado."</p>
+                    <h4>- Javier M.</h4>
+                    <span class="platform"><i class="fa-brands fa-facebook"></i> Facebook Review</span>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Compré el modelo de pared para mi departamento y es súper sólido. La instalación fue sencilla y
+                        la atención de 10."</p>
+                    <h4>- Estefanía R.</h4>
+                    <span class="platform"><i class="fa-brands fa-instagram"></i> Instagram</span>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"La mejor relación precio-calidad que encontré en Argentina. Se nota la dedicación en cada
+                        detalle de la madera."</p>
+                    <h4>- Escuela Tigre Negro</h4>
+                    <span class="platform"><i class="fa-brands fa-google"></i> Google Review</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Contáctanos</h2>
+                    <p>Estamos listos para equipar tu entrenamiento. Escríbenos por WhatsApp o encuéntranos en redes.
+                    </p>
+                    <ul class="contact-details">
+                        <li>
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <a href="https://wa.me/541164992982" target="_blank">+54 11 6499-2982</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:metal5942@gmail.com">metal5942@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <strong>Ubicación</strong>
+                                <span>Calle 29 5942, Berazategui, Provincia de Buenos Aires</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/woodendummyberazategui" target="_blank"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/woodendummyberazategui" target="_blank"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@woodendummyberazategui" target="_blank"><i
+                                class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Calle+29+5942,+Berazategui,+Provincia+de+Buenos+Aires" target="_blank" class="map-overlay" title="Abrir en Google Maps"></a>
+                    <iframe
+                        src="https://maps.google.com/maps?q=Calle+29+5942,+Berazategui,+Provincia+de+Buenos+Aires&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Wooden Dummy Berazategui. Todos los derechos reservados.</p>
+            <p class="designer-credits">Diseñado con <i class="fa-solid fa-bolt"></i> por Antigravity</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+        <a class="next" onclick="changeSlide(1)">&#10095;</a>
+        <div class="zoom-controls">
+            <button onclick="toggleZoom()" class="btn-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
